@@ -1,0 +1,1142 @@
+{
+ "pack": "starter",
+ "volume": "1s",
+ "lessons": [
+  {
+   "id": "l1",
+   "unit": "第1单元",
+   "title": "早安，小伙伴",
+   "words": [
+    {
+     "word": "hello",
+     "ipa": "/həˈɫoʊ/",
+     "pos": "感叹词",
+     "meaning": "你好",
+     "line": "Hello, my name is May.",
+     "distractors": [
+      "早晨",
+      "挥手",
+      "我们"
+     ],
+     "audio": {
+      "word": [
+       0,
+       1.249
+      ],
+      "line": [
+       1.699,
+       4.214
+      ]
+     }
+    },
+    {
+     "word": "my",
+     "ipa": "/ˈmaɪ/",
+     "pos": "限定词",
+     "meaning": "我的",
+     "line": "Hello, my name is May.",
+     "distractors": [
+      "爸爸",
+      "你",
+      "再见"
+     ],
+     "audio": {
+      "word": [
+       4.664,
+       5.803
+      ],
+      "line": [
+       1.699,
+       4.214
+      ]
+     }
+    },
+    {
+     "word": "name",
+     "ipa": "/ˈneɪm/",
+     "pos": "名词",
+     "meaning": "名字",
+     "line": "Hello, my name is May.",
+     "distractors": [
+      "我",
+      "我们",
+      "你好"
+     ],
+     "audio": {
+      "word": [
+       6.253,
+       7.557
+      ],
+      "line": [
+       1.699,
+       4.214
+      ]
+     }
+    },
+    {
+     "word": "morning",
+     "ipa": "/ˈmɔɹnɪŋ/",
+     "pos": "名词",
+     "meaning": "早晨",
+     "line": "Good morning, Dad!",
+     "distractors": [
+      "挥手",
+      "再见",
+      "我的"
+     ],
+     "audio": {
+      "word": [
+       8.007,
+       9.487
+      ],
+      "line": [
+       9.937,
+       12.216
+      ]
+     }
+    },
+    {
+     "word": "dad",
+     "ipa": "/ˈdæd/",
+     "pos": "名词",
+     "meaning": "爸爸",
+     "line": "Good morning, Dad!",
+     "distractors": [
+      "你",
+      "你好",
+      "名字"
+     ],
+     "audio": {
+      "word": [
+       12.666,
+       13.88
+      ],
+      "line": [
+       9.937,
+       12.216
+      ]
+     }
+    },
+    {
+     "word": "I",
+     "ipa": "/ˈaɪ/",
+     "pos": "代词",
+     "meaning": "我",
+     "line": "I wave to you.",
+     "distractors": [
+      "我们",
+      "我的",
+      "早晨"
+     ],
+     "audio": {
+      "word": [
+       14.33,
+       15.38
+      ],
+      "line": [
+       15.83,
+       17.429
+      ]
+     }
+    },
+    {
+     "word": "wave",
+     "ipa": "/ˈweɪv/",
+     "pos": "动词",
+     "meaning": "挥手",
+     "line": "I wave to you.",
+     "distractors": [
+      "再见",
+      "名字",
+      "爸爸"
+     ],
+     "audio": {
+      "word": [
+       17.879,
+       19.218
+      ],
+      "line": [
+       15.83,
+       17.429
+      ]
+     }
+    },
+    {
+     "word": "you",
+     "ipa": "/ˈju/",
+     "pos": "代词",
+     "meaning": "你",
+     "line": "I wave to you.",
+     "distractors": [
+      "你好",
+      "早晨",
+      "我"
+     ],
+     "audio": {
+      "word": [
+       19.668,
+       20.808
+      ],
+      "line": [
+       15.83,
+       17.429
+      ]
+     }
+    },
+    {
+     "word": "we",
+     "ipa": "/ˈwi/",
+     "pos": "代词",
+     "meaning": "我们",
+     "line": "We say goodbye at the gate.",
+     "distractors": [
+      "我的",
+      "爸爸",
+      "挥手"
+     ],
+     "audio": {
+      "word": [
+       21.258,
+       22.397
+      ],
+      "line": [
+       22.847,
+       25.046
+      ]
+     }
+    },
+    {
+     "word": "goodbye",
+     "ipa": "/ˌɡʊdˈbaɪ/",
+     "pos": "感叹词",
+     "meaning": "再见",
+     "line": "We say goodbye at the gate.",
+     "distractors": [
+      "名字",
+      "我",
+      "你"
+     ],
+     "audio": {
+      "word": [
+       25.496,
+       26.801
+      ],
+      "line": [
+       22.847,
+       25.046
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "unit": "第2单元",
+   "title": "我的书桌",
+   "words": [
+    {
+     "word": "pencil",
+     "ipa": "/ˈpɛnsəɫ/",
+     "pos": "名词",
+     "meaning": "铅笔",
+     "line": "A pencil rolls across my desk.",
+     "distractors": [
+      "蓝色的",
+      "尺子",
+      "橡皮"
+     ],
+     "audio": {
+      "word": [
+       27.251,
+       28.66
+      ],
+      "line": [
+       29.11,
+       31.879
+      ]
+     }
+    },
+    {
+     "word": "desk",
+     "ipa": "/ˈdɛsk/",
+     "pos": "名词",
+     "meaning": "书桌",
+     "line": "A pencil rolls across my desk.",
+     "distractors": [
+      "钢笔",
+      "椅子",
+      "纸"
+     ],
+     "audio": {
+      "word": [
+       32.329,
+       33.768
+      ],
+      "line": [
+       29.11,
+       31.879
+      ]
+     }
+    },
+    {
+     "word": "book",
+     "ipa": "/ˈbʊk/",
+     "pos": "名词",
+     "meaning": "书",
+     "line": "My book has a blue cover.",
+     "distractors": [
+      "包",
+      "橡皮",
+      "铅笔"
+     ],
+     "audio": {
+      "word": [
+       34.218,
+       35.488
+      ],
+      "line": [
+       35.938,
+       38.157
+      ]
+     }
+    },
+    {
+     "word": "blue",
+     "ipa": "/ˈbɫu/",
+     "pos": "形容词",
+     "meaning": "蓝色的",
+     "line": "My book has a blue cover.",
+     "distractors": [
+      "尺子",
+      "纸",
+      "书桌"
+     ],
+     "audio": {
+      "word": [
+       38.607,
+       39.806
+      ],
+      "line": [
+       35.938,
+       38.157
+      ]
+     }
+    },
+    {
+     "word": "pen",
+     "ipa": "/ˈpɛn/",
+     "pos": "名词",
+     "meaning": "钢笔",
+     "line": "Put the pen in the bag.",
+     "distractors": [
+      "椅子",
+      "铅笔",
+      "书"
+     ],
+     "audio": {
+      "word": [
+       40.256,
+       41.556
+      ],
+      "line": [
+       42.006,
+       43.99
+      ]
+     }
+    },
+    {
+     "word": "bag",
+     "ipa": "/ˈbæɡ/",
+     "pos": "名词",
+     "meaning": "包",
+     "line": "Put the pen in the bag.",
+     "distractors": [
+      "橡皮",
+      "书桌",
+      "蓝色的"
+     ],
+     "audio": {
+      "word": [
+       44.44,
+       45.709
+      ],
+      "line": [
+       42.006,
+       43.99
+      ]
+     }
+    },
+    {
+     "word": "ruler",
+     "ipa": "/ˈɹuɫɝ/",
+     "pos": "名词",
+     "meaning": "尺子",
+     "line": "The ruler is beside the chair.",
+     "distractors": [
+      "纸",
+      "书",
+      "钢笔"
+     ],
+     "audio": {
+      "word": [
+       46.159,
+       47.479
+      ],
+      "line": [
+       47.928,
+       50.368
+      ]
+     }
+    },
+    {
+     "word": "chair",
+     "ipa": "/ˈtʃɛɹ/",
+     "pos": "名词",
+     "meaning": "椅子",
+     "line": "The ruler is beside the chair.",
+     "distractors": [
+      "铅笔",
+      "蓝色的",
+      "包"
+     ],
+     "audio": {
+      "word": [
+       50.818,
+       52.127
+      ],
+      "line": [
+       47.928,
+       50.368
+      ]
+     }
+    },
+    {
+     "word": "eraser",
+     "ipa": "/iˈɹeɪsɝ/",
+     "pos": "名词",
+     "meaning": "橡皮",
+     "line": "My eraser sits on the paper.",
+     "distractors": [
+      "书桌",
+      "钢笔",
+      "尺子"
+     ],
+     "audio": {
+      "word": [
+       52.577,
+       53.991
+      ],
+      "line": [
+       54.441,
+       56.905
+      ]
+     }
+    },
+    {
+     "word": "paper",
+     "ipa": "/ˈpeɪpɝ/",
+     "pos": "名词",
+     "meaning": "纸",
+     "line": "My eraser sits on the paper.",
+     "distractors": [
+      "书",
+      "包",
+      "椅子"
+     ],
+     "audio": {
+      "word": [
+       57.355,
+       58.705
+      ],
+      "line": [
+       54.441,
+       56.905
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "unit": "第3单元",
+   "title": "数一数",
+   "words": [
+    {
+     "word": "one",
+     "ipa": "/ˈwən/",
+     "pos": "数词",
+     "meaning": "一",
+     "line": "One bird sits on a branch.",
+     "distractors": [
+      "三",
+      "六",
+      "八"
+     ],
+     "audio": {
+      "word": [
+       59.155,
+       60.459
+      ],
+      "line": [
+       60.909,
+       63.283
+      ]
+     }
+    },
+    {
+     "word": "bird",
+     "ipa": "/ˈbɝd/",
+     "pos": "名词",
+     "meaning": "鸟",
+     "line": "One bird sits on a branch.",
+     "distractors": [
+      "四",
+      "七",
+      "盒子"
+     ],
+     "audio": {
+      "word": [
+       63.733,
+       64.972
+      ],
+      "line": [
+       60.909,
+       63.283
+      ]
+     }
+    },
+    {
+     "word": "two",
+     "ipa": "/ˈtu/",
+     "pos": "数词",
+     "meaning": "二",
+     "line": "Two cats watch three ants.",
+     "distractors": [
+      "五",
+      "八",
+      "一"
+     ],
+     "audio": {
+      "word": [
+       65.422,
+       66.562
+      ],
+      "line": [
+       67.012,
+       69.441
+      ]
+     }
+    },
+    {
+     "word": "three",
+     "ipa": "/ˈθɹi/",
+     "pos": "数词",
+     "meaning": "三",
+     "line": "Two cats watch three ants.",
+     "distractors": [
+      "六",
+      "盒子",
+      "鸟"
+     ],
+     "audio": {
+      "word": [
+       69.891,
+       71.165
+      ],
+      "line": [
+       67.012,
+       69.441
+      ]
+     }
+    },
+    {
+     "word": "four",
+     "ipa": "/ˈfɔɹ/",
+     "pos": "数词",
+     "meaning": "四",
+     "line": "Four frogs jump past five ducks.",
+     "distractors": [
+      "七",
+      "一",
+      "二"
+     ],
+     "audio": {
+      "word": [
+       71.615,
+       72.985
+      ],
+      "line": [
+       73.435,
+       76.449
+      ]
+     }
+    },
+    {
+     "word": "five",
+     "ipa": "/ˈfaɪv/",
+     "pos": "数词",
+     "meaning": "五",
+     "line": "Four frogs jump past five ducks.",
+     "distractors": [
+      "八",
+      "鸟",
+      "三"
+     ],
+     "audio": {
+      "word": [
+       76.899,
+       78.293
+      ],
+      "line": [
+       73.435,
+       76.449
+      ]
+     }
+    },
+    {
+     "word": "six",
+     "ipa": "/ˈsɪks/",
+     "pos": "数词",
+     "meaning": "六",
+     "line": "Six bees fly over seven flowers.",
+     "distractors": [
+      "盒子",
+      "二",
+      "四"
+     ],
+     "audio": {
+      "word": [
+       78.743,
+       80.218
+      ],
+      "line": [
+       80.668,
+       83.707
+      ]
+     }
+    },
+    {
+     "word": "seven",
+     "ipa": "/ˈsɛvən/",
+     "pos": "数词",
+     "meaning": "七",
+     "line": "Six bees fly over seven flowers.",
+     "distractors": [
+      "一",
+      "三",
+      "五"
+     ],
+     "audio": {
+      "word": [
+       84.157,
+       85.631
+      ],
+      "line": [
+       80.668,
+       83.707
+      ]
+     }
+    },
+    {
+     "word": "eight",
+     "ipa": "/ˈeɪt/",
+     "pos": "数词",
+     "meaning": "八",
+     "line": "Eight shells fit in my little box.",
+     "distractors": [
+      "鸟",
+      "四",
+      "六"
+     ],
+     "audio": {
+      "word": [
+       86.081,
+       87.25
+      ],
+      "line": [
+       87.7,
+       90.424
+      ]
+     }
+    },
+    {
+     "word": "box",
+     "ipa": "/ˈbɑks/",
+     "pos": "名词",
+     "meaning": "盒子",
+     "line": "Eight shells fit in my little box.",
+     "distractors": [
+      "二",
+      "五",
+      "七"
+     ],
+     "audio": {
+      "word": [
+       90.874,
+       92.294
+      ],
+      "line": [
+       87.7,
+       90.424
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "unit": "第4单元",
+   "title": "画个彩虹",
+   "words": [
+    {
+     "word": "red",
+     "ipa": "/ˈɹɛd/",
+     "pos": "形容词",
+     "meaning": "红色的",
+     "line": "Red paint drips on my shoe.",
+     "distractors": [
+      "绿色的",
+      "黑色的",
+      "紫色"
+     ],
+     "audio": {
+      "word": [
+       92.744,
+       93.963
+      ],
+      "line": [
+       94.413,
+       96.802
+      ]
+     }
+    },
+    {
+     "word": "paint",
+     "ipa": "/ˈpeɪnt/",
+     "pos": "名词",
+     "meaning": "颜料",
+     "line": "Red paint drips on my shoe.",
+     "distractors": [
+      "黄色的",
+      "白色的",
+      "棕色"
+     ],
+     "audio": {
+      "word": [
+       97.252,
+       98.572
+      ],
+      "line": [
+       94.413,
+       96.802
+      ]
+     }
+    },
+    {
+     "word": "draw",
+     "ipa": "/ˈdɹɔ/",
+     "pos": "动词",
+     "meaning": "画",
+     "line": "I draw a green leaf.",
+     "distractors": [
+      "粉色的",
+      "紫色",
+      "红色的"
+     ],
+     "audio": {
+      "word": [
+       99.022,
+       100.216
+      ],
+      "line": [
+       100.666,
+       102.67
+      ]
+     }
+    },
+    {
+     "word": "green",
+     "ipa": "/ˈɡɹin/",
+     "pos": "形容词",
+     "meaning": "绿色的",
+     "line": "I draw a green leaf.",
+     "distractors": [
+      "黑色的",
+      "棕色",
+      "颜料"
+     ],
+     "audio": {
+      "word": [
+       103.12,
+       104.48
+      ],
+      "line": [
+       100.666,
+       102.67
+      ]
+     }
+    },
+    {
+     "word": "yellow",
+     "ipa": "/ˈjɛɫoʊ/",
+     "pos": "形容词",
+     "meaning": "黄色的",
+     "line": "My yellow star has a pink tip.",
+     "distractors": [
+      "白色的",
+      "红色的",
+      "画"
+     ],
+     "audio": {
+      "word": [
+       104.93,
+       106.244
+      ],
+      "line": [
+       106.694,
+       109.333
+      ]
+     }
+    },
+    {
+     "word": "pink",
+     "ipa": "/ˈpɪŋk/",
+     "pos": "形容词",
+     "meaning": "粉色的",
+     "line": "My yellow star has a pink tip.",
+     "distractors": [
+      "紫色",
+      "颜料",
+      "绿色的"
+     ],
+     "audio": {
+      "word": [
+       109.783,
+       111.132
+      ],
+      "line": [
+       106.694,
+       109.333
+      ]
+     }
+    },
+    {
+     "word": "black",
+     "ipa": "/ˈbɫæk/",
+     "pos": "形容词",
+     "meaning": "黑色的",
+     "line": "A black cat sleeps on white paper.",
+     "distractors": [
+      "棕色",
+      "画",
+      "黄色的"
+     ],
+     "audio": {
+      "word": [
+       111.582,
+       112.917
+      ],
+      "line": [
+       113.367,
+       116.281
+      ]
+     }
+    },
+    {
+     "word": "white",
+     "ipa": "/ˈhwaɪt/",
+     "pos": "形容词",
+     "meaning": "白色的",
+     "line": "A black cat sleeps on white paper.",
+     "distractors": [
+      "红色的",
+      "绿色的",
+      "粉色的"
+     ],
+     "audio": {
+      "word": [
+       116.731,
+       118.005
+      ],
+      "line": [
+       113.367,
+       116.281
+      ]
+     }
+    },
+    {
+     "word": "purple",
+     "ipa": "/ˈpɝpəɫ/",
+     "pos": "名词",
+     "meaning": "紫色",
+     "line": "I mix purple with brown.",
+     "distractors": [
+      "颜料",
+      "黄色的",
+      "黑色的"
+     ],
+     "audio": {
+      "word": [
+       118.455,
+       119.794
+      ],
+      "line": [
+       120.244,
+       122.503
+      ]
+     }
+    },
+    {
+     "word": "brown",
+     "ipa": "/ˈbɹaʊn/",
+     "pos": "名词",
+     "meaning": "棕色",
+     "line": "I mix purple with brown.",
+     "distractors": [
+      "画",
+      "粉色的",
+      "白色的"
+     ],
+     "audio": {
+      "word": [
+       122.953,
+       124.318
+      ],
+      "line": [
+       120.244,
+       122.503
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "l5",
+   "unit": "第5单元",
+   "title": "动动小手",
+   "words": [
+    {
+     "word": "clap",
+     "ipa": "/ˈkɫæp/",
+     "pos": "动词",
+     "meaning": "拍手",
+     "line": "I clap when the song ends.",
+     "distractors": [
+      "鼻子",
+      "指向",
+      "眼睛"
+     ],
+     "audio": {
+      "word": [
+       124.768,
+       126.127
+      ],
+      "line": [
+       126.577,
+       128.916
+      ]
+     }
+    },
+    {
+     "word": "song",
+     "ipa": "/ˈsɔŋ/",
+     "pos": "名词",
+     "meaning": "歌曲",
+     "line": "I clap when the song ends.",
+     "distractors": [
+      "手",
+      "耳朵",
+      "微笑"
+     ],
+     "audio": {
+      "word": [
+       129.366,
+       130.786
+      ],
+      "line": [
+       126.577,
+       128.916
+      ]
+     }
+    },
+    {
+     "word": "touch",
+     "ipa": "/ˈtətʃ/",
+     "pos": "动词",
+     "meaning": "触碰",
+     "line": "Touch your nose with one hand.",
+     "distractors": [
+      "手臂",
+      "眼睛",
+      "拍手"
+     ],
+     "audio": {
+      "word": [
+       131.236,
+       132.57
+      ],
+      "line": [
+       133.02,
+       135.409
+      ]
+     }
+    },
+    {
+     "word": "nose",
+     "ipa": "/ˈnoʊz/",
+     "pos": "名词",
+     "meaning": "鼻子",
+     "line": "Touch your nose with one hand.",
+     "distractors": [
+      "指向",
+      "微笑",
+      "歌曲"
+     ],
+     "audio": {
+      "word": [
+       135.859,
+       137.194
+      ],
+      "line": [
+       133.02,
+       135.409
+      ]
+     }
+    },
+    {
+     "word": "hand",
+     "ipa": "/ˈhænd/",
+     "pos": "名词",
+     "meaning": "手",
+     "line": "Touch your nose with one hand.",
+     "distractors": [
+      "耳朵",
+      "拍手",
+      "触碰"
+     ],
+     "audio": {
+      "word": [
+       137.644,
+       138.973
+      ],
+      "line": [
+       133.02,
+       135.409
+      ]
+     }
+    },
+    {
+     "word": "arm",
+     "ipa": "/ˈɑɹm/",
+     "pos": "名词",
+     "meaning": "手臂",
+     "line": "Lift your arm and point to your ear.",
+     "distractors": [
+      "眼睛",
+      "歌曲",
+      "鼻子"
+     ],
+     "audio": {
+      "word": [
+       139.423,
+       140.672
+      ],
+      "line": [
+       141.122,
+       143.751
+      ]
+     }
+    },
+    {
+     "word": "point",
+     "ipa": "/ˈpɔɪnt/",
+     "pos": "动词",
+     "meaning": "指向",
+     "line": "Lift your arm and point to your ear.",
+     "distractors": [
+      "微笑",
+      "触碰",
+      "手"
+     ],
+     "audio": {
+      "word": [
+       144.201,
+       145.541
+      ],
+      "line": [
+       141.122,
+       143.751
+      ]
+     }
+    },
+    {
+     "word": "ear",
+     "ipa": "/ˈiɹ/",
+     "pos": "名词",
+     "meaning": "耳朵",
+     "line": "Lift your arm and point to your ear.",
+     "distractors": [
+      "拍手",
+      "鼻子",
+      "手臂"
+     ],
+     "audio": {
+      "word": [
+       145.991,
+       147.16
+      ],
+      "line": [
+       141.122,
+       143.751
+      ]
+     }
+    },
+    {
+     "word": "eye",
+     "ipa": "/ˈaɪ/",
+     "pos": "名词",
+     "meaning": "眼睛",
+     "line": "Close one eye and smile.",
+     "distractors": [
+      "歌曲",
+      "手",
+      "指向"
+     ],
+     "audio": {
+      "word": [
+       147.61,
+       148.66
+      ],
+      "line": [
+       149.11,
+       151.399
+      ]
+     }
+    },
+    {
+     "word": "smile",
+     "ipa": "/ˈsmaɪɫ/",
+     "pos": "动词",
+     "meaning": "微笑",
+     "line": "Close one eye and smile.",
+     "distractors": [
+      "触碰",
+      "手臂",
+      "耳朵"
+     ],
+     "audio": {
+      "word": [
+       151.849,
+       153.348
+      ],
+      "line": [
+       149.11,
+       151.399
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "edition": "原创高频启蒙"
+}

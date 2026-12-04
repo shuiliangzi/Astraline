@@ -1,0 +1,461 @@
+{
+ "pack": "field",
+ "volume": "1",
+ "edition": "原创自然观察拓展 · 一年级",
+ "lessons": [
+  {
+   "id": "l1",
+   "unit": "自然观察 · 小手做家务",
+   "title": "小手做家务",
+   "words": [
+    {
+     "word": "towel",
+     "ipa": "/ˈtaʊəl/",
+     "meaning": "毛巾",
+     "line": "My towel has a little duck on it.",
+     "pos": "名词",
+     "distractors": [
+      "扫帚",
+      "瓶子",
+      "洗涤槽"
+     ],
+     "audio": {
+      "word": [
+       0.1,
+       1.494
+      ],
+      "line": [
+       1.794,
+       4.643
+      ]
+     }
+    },
+    {
+     "word": "soap",
+     "ipa": "/soʊp/",
+     "meaning": "肥皂",
+     "line": "The soap smells like a lemon.",
+     "pos": "名词",
+     "distractors": [
+      "刷子",
+      "盖子",
+      "海绵"
+     ],
+     "audio": {
+      "word": [
+       4.943,
+       6.478
+      ],
+      "line": [
+       6.778,
+       9.392
+      ]
+     }
+    },
+    {
+     "word": "broom",
+     "ipa": "/bruːm/",
+     "meaning": "扫帚",
+     "line": "I use a broom to sweep the floor.",
+     "pos": "名词",
+     "distractors": [
+      "餐叉",
+      "托盘",
+      "毛巾"
+     ],
+     "audio": {
+      "word": [
+       9.692,
+       11.201
+      ],
+      "line": [
+       11.501,
+       14.311
+      ]
+     }
+    },
+    {
+     "word": "brush",
+     "ipa": "/brʌʃ/",
+     "meaning": "刷子",
+     "line": "This soft brush is for my shoes.",
+     "pos": "名词",
+     "distractors": [
+      "瓶子",
+      "洗涤槽",
+      "肥皂"
+     ],
+     "audio": {
+      "word": [
+       14.611,
+       16.155
+      ],
+      "line": [
+       16.455,
+       19.404
+      ]
+     }
+    },
+    {
+     "word": "fork",
+     "ipa": "/fɔrk/",
+     "meaning": "餐叉",
+     "line": "I put a fork beside the plate.",
+     "pos": "名词",
+     "distractors": [
+      "盖子",
+      "海绵",
+      "扫帚"
+     ],
+     "audio": {
+      "word": [
+       19.704,
+       21.254
+      ],
+      "line": [
+       21.554,
+       24.283
+      ]
+     }
+    },
+    {
+     "word": "bottle",
+     "ipa": "/ˈbɑtəl/",
+     "meaning": "瓶子",
+     "line": "Can you fill my bottle with water?",
+     "pos": "名词",
+     "distractors": [
+      "托盘",
+      "毛巾",
+      "刷子"
+     ],
+     "audio": {
+      "word": [
+       24.583,
+       25.992
+      ],
+      "line": [
+       26.292,
+       29.056
+      ]
+     }
+    },
+    {
+     "word": "lid",
+     "ipa": "/lɪd/",
+     "meaning": "盖子",
+     "line": "The lid fits this pot.",
+     "pos": "名词",
+     "distractors": [
+      "洗涤槽",
+      "肥皂",
+      "餐叉"
+     ],
+     "audio": {
+      "word": [
+       29.356,
+       30.7
+      ],
+      "line": [
+       31,
+       33.28
+      ]
+     }
+    },
+    {
+     "word": "tray",
+     "ipa": "/treɪ/",
+     "meaning": "托盘",
+     "line": "We carry the cups on a tray.",
+     "pos": "名词",
+     "distractors": [
+      "海绵",
+      "扫帚",
+      "瓶子"
+     ],
+     "audio": {
+      "word": [
+       33.58,
+       34.934
+      ],
+      "line": [
+       35.234,
+       37.833
+      ]
+     }
+    },
+    {
+     "word": "sink",
+     "ipa": "/sɪŋk/",
+     "meaning": "洗涤槽",
+     "line": "Dad washes the cups in the sink.",
+     "pos": "名词",
+     "distractors": [
+      "毛巾",
+      "刷子",
+      "盖子"
+     ],
+     "audio": {
+      "word": [
+       38.133,
+       39.693
+      ],
+      "line": [
+       39.993,
+       42.877
+      ]
+     }
+    },
+    {
+     "word": "sponge",
+     "ipa": "/spʌndʒ/",
+     "meaning": "海绵",
+     "line": "My sponge soaks up the water.",
+     "pos": "名词",
+     "distractors": [
+      "肥皂",
+      "餐叉",
+      "托盘"
+     ],
+     "audio": {
+      "word": [
+       43.177,
+       44.996
+      ],
+      "line": [
+       45.296,
+       48.03
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "unit": "自然观察 · 草地上的朋友",
+   "title": "草地上的朋友",
+   "words": [
+    {
+     "word": "snail",
+     "ipa": "/sneɪl/",
+     "meaning": "蜗牛",
+     "line": "A snail rests under a leaf.",
+     "pos": "名词",
+     "distractors": [
+      "瓢虫",
+      "飞蛾",
+      "松鼠"
+     ],
+     "audio": {
+      "word": [
+       48.33,
+       49.949
+      ],
+      "line": [
+       50.249,
+       52.914
+      ]
+     }
+    },
+    {
+     "word": "ant",
+     "ipa": "/ænt/",
+     "meaning": "蚂蚁",
+     "line": "An ant carries a crumb.",
+     "pos": "名词",
+     "distractors": [
+      "蠕虫",
+      "蟋蟀",
+      "刺猬"
+     ],
+     "audio": {
+      "word": [
+       53.214,
+       54.578
+      ],
+      "line": [
+       54.878,
+       57.192
+      ]
+     }
+    },
+    {
+     "word": "ladybug",
+     "ipa": "/ˈleɪdiˌbʌɡ/",
+     "meaning": "瓢虫",
+     "line": "A ladybug lands on my sleeve.",
+     "pos": "名词",
+     "distractors": [
+      "甲虫",
+      "麻雀",
+      "蜗牛"
+     ],
+     "audio": {
+      "word": [
+       57.492,
+       59.131
+      ],
+      "line": [
+       59.431,
+       62.36
+      ]
+     }
+    },
+    {
+     "word": "worm",
+     "ipa": "/wɝm/",
+     "meaning": "蠕虫",
+     "line": "A worm hides in the soil.",
+     "pos": "名词",
+     "distractors": [
+      "飞蛾",
+      "松鼠",
+      "蚂蚁"
+     ],
+     "audio": {
+      "word": [
+       62.66,
+       64.085
+      ],
+      "line": [
+       64.385,
+       66.839
+      ]
+     }
+    },
+    {
+     "word": "beetle",
+     "ipa": "/ˈbiːtəl/",
+     "meaning": "甲虫",
+     "line": "The beetle has a shiny back.",
+     "pos": "名词",
+     "distractors": [
+      "蟋蟀",
+      "刺猬",
+      "瓢虫"
+     ],
+     "audio": {
+      "word": [
+       67.139,
+       68.533
+      ],
+      "line": [
+       68.833,
+       71.363
+      ]
+     }
+    },
+    {
+     "word": "moth",
+     "ipa": "/mɔθ/",
+     "meaning": "飞蛾",
+     "line": "A moth rests beside our lamp.",
+     "pos": "名词",
+     "distractors": [
+      "麻雀",
+      "蜗牛",
+      "蠕虫"
+     ],
+     "audio": {
+      "word": [
+       71.663,
+       73.147
+      ],
+      "line": [
+       73.447,
+       76.396
+      ]
+     }
+    },
+    {
+     "word": "cricket",
+     "ipa": "/ˈkrɪkɪt/",
+     "meaning": "蟋蟀",
+     "line": "I can hear a cricket at night.",
+     "pos": "名词",
+     "distractors": [
+      "松鼠",
+      "蚂蚁",
+      "甲虫"
+     ],
+     "audio": {
+      "word": [
+       76.696,
+       78.245
+      ],
+      "line": [
+       78.545,
+       81.09
+      ]
+     }
+    },
+    {
+     "word": "sparrow",
+     "ipa": "/ˈspæroʊ/",
+     "meaning": "麻雀",
+     "line": "A sparrow hops along the fence.",
+     "pos": "名词",
+     "distractors": [
+      "刺猬",
+      "瓢虫",
+      "飞蛾"
+     ],
+     "audio": {
+      "word": [
+       81.39,
+       82.954
+      ],
+      "line": [
+       83.254,
+       86.183
+      ]
+     }
+    },
+    {
+     "word": "squirrel",
+     "ipa": "/ˈskwɝəl/",
+     "meaning": "松鼠",
+     "line": "The squirrel holds a nut.",
+     "pos": "名词",
+     "distractors": [
+      "蜗牛",
+      "蠕虫",
+      "蟋蟀"
+     ],
+     "audio": {
+      "word": [
+       86.483,
+       88.117
+      ],
+      "line": [
+       88.417,
+       90.782
+      ]
+     }
+    },
+    {
+     "word": "hedgehog",
+     "ipa": "/ˈhɛdʒhɔɡ/",
+     "meaning": "刺猬",
+     "line": "The hedgehog curls up on the grass.",
+     "pos": "名词",
+     "distractors": [
+      "蚂蚁",
+      "甲虫",
+      "麻雀"
+     ],
+     "audio": {
+      "word": [
+       91.082,
+       92.731
+      ],
+      "line": [
+       93.031,
+       96.08
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
