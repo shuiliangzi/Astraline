@@ -1,0 +1,461 @@
+{
+ "pack": "field",
+ "volume": "2",
+ "edition": "原创自然观察拓展 · 二年级",
+ "lessons": [
+  {
+   "id": "l1",
+   "unit": "自然观察 · 准备去郊游",
+   "title": "准备去郊游",
+   "words": [
+    {
+     "word": "tent",
+     "ipa": "/tɛnt/",
+     "meaning": "帐篷",
+     "line": "Our tent has room for two.",
+     "pos": "名词",
+     "distractors": [
+      "提灯",
+      "拉链",
+      "野餐"
+     ],
+     "audio": {
+      "word": [
+       0.1,
+       1.554
+      ],
+      "line": [
+       1.854,
+       4.334
+      ]
+     }
+    },
+    {
+     "word": "blanket",
+     "ipa": "/ˈblæŋkɪt/",
+     "meaning": "毯子",
+     "line": "We spread a blanket on the grass.",
+     "pos": "名词",
+     "distractors": [
+      "指南针",
+      "保温瓶",
+      "手电筒"
+     ],
+     "audio": {
+      "word": [
+       4.634,
+       6.268
+      ],
+      "line": [
+       6.568,
+       9.447
+      ]
+     }
+    },
+    {
+     "word": "lantern",
+     "ipa": "/ˈlæntɚn/",
+     "meaning": "提灯",
+     "line": "The lantern lights our picnic table.",
+     "pos": "名词",
+     "distractors": [
+      "靴子",
+      "哨子",
+      "帐篷"
+     ],
+     "audio": {
+      "word": [
+       9.747,
+       11.361
+      ],
+      "line": [
+       11.661,
+       14.635
+      ]
+     }
+    },
+    {
+     "word": "compass",
+     "ipa": "/ˈkʌmpəs/",
+     "meaning": "指南针",
+     "line": "My compass points north.",
+     "pos": "名词",
+     "distractors": [
+      "拉链",
+      "野餐",
+      "毯子"
+     ],
+     "audio": {
+      "word": [
+       14.935,
+       16.615
+      ],
+      "line": [
+       16.915,
+       19.389
+      ]
+     }
+    },
+    {
+     "word": "boots",
+     "ipa": "/buːts/",
+     "meaning": "靴子",
+     "line": "These boots keep my feet dry.",
+     "pos": "名词",
+     "distractors": [
+      "保温瓶",
+      "手电筒",
+      "提灯"
+     ],
+     "audio": {
+      "word": [
+       19.689,
+       21.263
+      ],
+      "line": [
+       21.563,
+       24.263
+      ]
+     }
+    },
+    {
+     "word": "zipper",
+     "ipa": "/ˈzɪpɚ/",
+     "meaning": "拉链",
+     "line": "The zipper on my bag is stuck.",
+     "pos": "名词",
+     "distractors": [
+      "哨子",
+      "帐篷",
+      "指南针"
+     ],
+     "audio": {
+      "word": [
+       24.563,
+       25.992
+      ],
+      "line": [
+       26.292,
+       28.991
+      ]
+     }
+    },
+    {
+     "word": "thermos",
+     "ipa": "/ˈθɝməs/",
+     "meaning": "保温瓶",
+     "line": "Our thermos keeps the soup warm.",
+     "pos": "名词",
+     "distractors": [
+      "野餐",
+      "毯子",
+      "靴子"
+     ],
+     "audio": {
+      "word": [
+       29.291,
+       30.996
+      ],
+      "line": [
+       31.296,
+       34.12
+      ]
+     }
+    },
+    {
+     "word": "whistle",
+     "ipa": "/ˈwɪsəl/",
+     "meaning": "哨子",
+     "line": "My whistle hangs on a string.",
+     "pos": "名词",
+     "distractors": [
+      "手电筒",
+      "提灯",
+      "拉链"
+     ],
+     "audio": {
+      "word": [
+       34.42,
+       35.904
+      ],
+      "line": [
+       36.204,
+       38.758
+      ]
+     }
+    },
+    {
+     "word": "picnic",
+     "ipa": "/ˈpɪknɪk/",
+     "meaning": "野餐",
+     "line": "We have a picnic by the lake.",
+     "pos": "名词",
+     "distractors": [
+      "帐篷",
+      "指南针",
+      "保温瓶"
+     ],
+     "audio": {
+      "word": [
+       39.058,
+       40.663
+      ],
+      "line": [
+       40.963,
+       43.532
+      ]
+     }
+    },
+    {
+     "word": "torch",
+     "ipa": "/tɔrtʃ/",
+     "meaning": "手电筒",
+     "line": "I shine my torch under the bench.",
+     "pos": "名词",
+     "distractors": [
+      "毯子",
+      "靴子",
+      "哨子"
+     ],
+     "audio": {
+      "word": [
+       43.832,
+       45.331
+      ],
+      "line": [
+       45.631,
+       48.505
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "unit": "自然观察 · 湖边的四季",
+   "title": "湖边的四季",
+   "words": [
+    {
+     "word": "bud",
+     "ipa": "/bʌd/",
+     "meaning": "花苞",
+     "line": "One pink bud opens by the pond.",
+     "pos": "名词",
+     "distractors": [
+      "树枝",
+      "芦苇",
+      "霜"
+     ],
+     "audio": {
+      "word": [
+       48.805,
+       50.145
+      ],
+      "line": [
+       50.445,
+       53.389
+      ]
+     }
+    },
+    {
+     "word": "blossom",
+     "ipa": "/ˈblɑsəm/",
+     "meaning": "花朵",
+     "line": "A white blossom falls into my palm.",
+     "pos": "名词",
+     "distractors": [
+      "根",
+      "蕨类植物",
+      "薄雾"
+     ],
+     "audio": {
+      "word": [
+       53.689,
+       55.418
+      ],
+      "line": [
+       55.718,
+       58.867
+      ]
+     }
+    },
+    {
+     "word": "branch",
+     "ipa": "/bræntʃ/",
+     "meaning": "树枝",
+     "line": "The bird sits on a low branch.",
+     "pos": "名词",
+     "distractors": [
+      "种子",
+      "小卵石",
+      "花苞"
+     ],
+     "audio": {
+      "word": [
+       59.167,
+       60.782
+      ],
+      "line": [
+       61.082,
+       63.781
+      ]
+     }
+    },
+    {
+     "word": "root",
+     "ipa": "/ruːt/",
+     "meaning": "根",
+     "line": "A thick root holds the tree in the mud.",
+     "pos": "名词",
+     "distractors": [
+      "芦苇",
+      "霜",
+      "花朵"
+     ],
+     "audio": {
+      "word": [
+       64.081,
+       65.475
+      ],
+      "line": [
+       65.775,
+       68.664
+      ]
+     }
+    },
+    {
+     "word": "seed",
+     "ipa": "/siːd/",
+     "meaning": "种子",
+     "line": "I plant a seed in a small pot.",
+     "pos": "名词",
+     "distractors": [
+      "蕨类植物",
+      "薄雾",
+      "树枝"
+     ],
+     "audio": {
+      "word": [
+       68.964,
+       70.369
+      ],
+      "line": [
+       70.669,
+       73.598
+      ]
+     }
+    },
+    {
+     "word": "reed",
+     "ipa": "/riːd/",
+     "meaning": "芦苇",
+     "line": "A tall reed bends in the wind.",
+     "pos": "名词",
+     "distractors": [
+      "小卵石",
+      "花苞",
+      "根"
+     ],
+     "audio": {
+      "word": [
+       73.898,
+       75.247
+      ],
+      "line": [
+       75.547,
+       78.121
+      ]
+     }
+    },
+    {
+     "word": "fern",
+     "ipa": "/fɝn/",
+     "meaning": "蕨类植物",
+     "line": "The fern grows in the shade.",
+     "pos": "名词",
+     "distractors": [
+      "霜",
+      "花朵",
+      "种子"
+     ],
+     "audio": {
+      "word": [
+       78.421,
+       79.916
+      ],
+      "line": [
+       80.216,
+       82.63
+      ]
+     }
+    },
+    {
+     "word": "pebble",
+     "ipa": "/ˈpɛbəl/",
+     "meaning": "小卵石",
+     "line": "I draw a face on a smooth pebble.",
+     "pos": "名词",
+     "distractors": [
+      "薄雾",
+      "树枝",
+      "芦苇"
+     ],
+     "audio": {
+      "word": [
+       82.93,
+       84.349
+      ],
+      "line": [
+       84.649,
+       87.508
+      ]
+     }
+    },
+    {
+     "word": "frost",
+     "ipa": "/frɔst/",
+     "meaning": "霜",
+     "line": "We see frost on the grass.",
+     "pos": "名词",
+     "distractors": [
+      "花苞",
+      "根",
+      "蕨类植物"
+     ],
+     "audio": {
+      "word": [
+       87.808,
+       89.553
+      ],
+      "line": [
+       89.853,
+       92.462
+      ]
+     }
+    },
+    {
+     "word": "mist",
+     "ipa": "/mɪst/",
+     "meaning": "薄雾",
+     "line": "The morning mist hides the far bank.",
+     "pos": "名词",
+     "distractors": [
+      "花朵",
+      "种子",
+      "小卵石"
+     ],
+     "audio": {
+      "word": [
+       92.762,
+       94.351
+      ],
+      "line": [
+       94.651,
+       97.615
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

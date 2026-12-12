@@ -1,0 +1,75 @@
+/* Immersive fishing HUD. The existing harbor and course chart keep their document layout. */
+.wh-tool-icon{display:none}
+body.fishing-stage{min-height:100dvh;--glass:rgba(255,250,231,.86);--edge:rgba(255,255,244,.8);--inkwater:#254d46;overflow:hidden}
+body.fishing-stage main,.fishing-stage .wh-stage,.fishing-stage .wh-stage[data-wordstage] .wh-sea{position:fixed;inset:0;margin:0;padding:0;width:100%;height:100dvh;max-width:none;border:0;border-radius:0}
+body.fishing-stage header{position:fixed;inset:0;display:block;pointer-events:none;border:0;width:auto;max-width:none;margin:0;padding:0;height:0;z-index:5;background:none;box-shadow:none}
+.fishing-stage header nav{display:contents}
+.fishing-stage header button,.fishing-stage .wh-region,.fishing-stage .wh-course-pill{pointer-events:auto}
+body.fishing-stage .mast,body.fishing-stage #harborBtn,.fishing-stage .purse,.wh-stage .wh-region summary,.wh-stage .wh-course-pill,.fishing-stage #wordNav button,.wh-stage .wh-switch,.wh-stage .wh-live>div,.wh-paper-card{
+background:var(--glass);color:var(--inkwater);border:1px solid var(--edge);box-shadow:0 3px 16px #28483821;backdrop-filter:blur(9px)}
+body.fishing-stage .mast{position:fixed;top:16px;left:18px;padding:6px 12px;display:flex;border-radius:18px;gap:7px;height:46px}
+.fishing-stage .mast strong{font:700 17px/1.1 var(--serif);color:#234b44;background:none;padding:0}
+.fishing-stage .mast small{display:block;font:10px Georgia;letter-spacing:.10em;margin:2px 0 0}
+.wh-region{position:absolute;z-index:2;top:67px;left:18px;color:var(--inkwater);font-size:14px}
+.wh-region summary,.wh-region button{cursor:pointer;list-style:none;border-radius:24px;padding:8px 15px;min-height:44px;display:grid;place-items:center}
+.wh-region>div{display:grid;gap:4px;background:#fffaedeb;padding:6px;border-radius:16px}
+.fishing-stage #harborBtn{position:fixed;top:16px;right:18px;min-height:44px;padding:8px 16px;border-radius:24px}
+.fishing-stage .purse{position:fixed;top:68px;right:18px;border-radius:24px;padding:3px 10px}
+body.fishing-stage #wordNav{position:fixed;right:18px;top:50%;transform:translateY(-50%);display:grid;grid-template-columns:1fr;gap:6px;border:0;overflow:visible;touch-action:manipulation}
+body.fishing-stage #wordNav button{border-radius:50%;width:48px;height:48px;min-width:44px;min-height:44px;padding:3px 0;display:grid;justify-items:center;align-content:center;font:600 10px/1.15 system-ui;gap:1px}
+.fishing-stage #wordNav .wh-tool-icon{display:block;width:19px;height:19px;pointer-events:none}
+.fishing-stage #wordNav button:disabled{opacity:.70}
+.wh-stage .wh-course-pill{position:absolute;left:50%;top:16px;transform:translateX(-50%);display:grid;justify-items:center;min-height:44px;border-radius:24px;padding:5px 20px;font:600 15px var(--serif)}
+.wh-course-pill small{font:11px/1.45 system-ui;color:#486259}
+.wh-stage .wh-panel{position:absolute;left:50%;margin:0;transform:translateX(-50%)}
+.wh-stage .wh-deck-controls{bottom:max(18px,env(safe-area-inset-bottom));background:none;border:0;padding:0;text-align:center;width:min(600px,96vw);pointer-events:none}
+.wh-deck-controls button{pointer-events:auto}
+.wh-stage .wh-controlgrid,.wh-stage .wh-live{display:flex;flex-direction:column-reverse;align-items:center;gap:7px}
+.wh-stage .wh-switch{margin:0 3px;border-radius:30px}.wh-stage .wh-switch button{min-height:44px;padding:3px 12px;background:none;border:0}
+.wh-stage .wh-switch button[aria-pressed=true]{background:#355c50;color:#fff5df}
+.wh-stage .wh-live>div{border-radius:24px;padding:5px 14px}.wh-stage .wh-live h2{font-size:14px}.wh-stage .wh-live p{margin:0;font-size:12px}
+.wh-stage .wh-controlgrid>button,.wh-stage .wh-live>button{padding:0;width:74px;height:74px;min-height:0;white-space:nowrap;border-radius:50%;border:2px solid #efe1b2;outline:1px solid #576e58;background:radial-gradient(circle at 36% 26%,#588471,#305e52 64%,#244c42);box-shadow:0 4px 18px #1d39384a,inset 0 0 0 3px #dcdbad66;color:#fff7e4;font:700 19px var(--serif)}
+.wh-stage .wh-live>button{font-size:15px}
+.wh-stage[data-wordstage=bite] .wh-live>button{background:#a2553f}
+.wh-stage .wh-detail,.wh-stage .wh-correction{width:fit-content;margin:4px auto;background:#fbf6e5ed;padding:3px 12px;border-radius:14px;font-size:12px}
+.wh-stage .wh-sea .wh-hook{left:50%;top:50%;transform:translate(-50%,-50%);height:58px;padding:0 19px;white-space:nowrap;border-radius:50%;border:1px solid #fff6d7;background:#985b43dd;color:#fff9e9;font:700 16px var(--serif);box-shadow:0 0 0 7px #fff3cf55,0 0 0 15px #ffefbb32;animation:bay-bite 1s ease-in-out infinite alternate}
+@keyframes bay-bite{to{box-shadow:0 0 0 13px #fff3cf60,0 0 0 29px #ffefbb19}}
+.wh-stage .wh-paper-card{top:50%;transform:translate(-50%,-50%);background:rgba(255,250,234,.91);backdrop-filter:blur(12px);border-radius:18px;padding:clamp(14px,2.4vw,30px);width:min(580px,94vw);max-height:calc(100dvh - 158px);overflow:auto;overscroll-behavior:contain}
+.wh-stage[data-wordstage=catch] .wh-paper-card{width:min(880px,96vw)}
+.wh-stage .wh-fish-hero{margin:0 0 8px}
+.wh-stage .wh-fish-hero input:not(:checked)~.wh-fish-view img{height:clamp(120px,22vh,235px)}
+.fishing-stage #saveNotice:not(:empty){position:fixed;bottom:8px;left:8px;max-width:80%;width:auto;background:#fff4d9;color:#543c28;padding:3px 8px;z-index:6}
+.wh-stage .wh-sea:has(canvas[data-quality=reduced]) .wh-hook{animation:none}
+@media(prefers-reduced-motion:reduce){.wh-stage .wh-sea .wh-hook{animation:none}}
+@media(max-width:640px){body.fishing-stage .mast{left:8px;top:9px;padding:5px 8px;border-radius:14px}.fishing-stage .mast .seal{display:none}.fishing-stage #harborBtn{top:9px;right:8px;padding:4px 9px}.fishing-stage .purse{top:61px;right:8px}.wh-stage .wh-region{top:61px;left:8px}.wh-stage .wh-region summary{padding:5px 9px;font-size:12px}.wh-stage .wh-course-pill{top:9px;max-width:48vw;padding:5px 11px;font-size:12px}
+body.fishing-stage #wordNav{top:118px;right:8px;transform:none;gap:4px}
+body.fishing-stage #wordNav button{width:44px;height:44px}
+.wh-stage .wh-deck-controls{bottom:max(12px,env(safe-area-inset-bottom))}
+.wh-stage .wh-paper-card{z-index:4}
+}
+@media(max-height:560px){body.fishing-stage #wordNav{top:auto;bottom:8px;right:8px;grid-template-columns:repeat(2,44px);transform:none;gap:2px}.wh-stage .wh-paper-card{max-height:75dvh}}
+
+@media(max-width:640px){.fishing-stage:has(.wh-paper-card) #wordNav{top:auto;bottom:8px;display:flex;justify-content:flex-end}.fishing-stage:has(.wh-paper-card) #wordNav button:disabled{display:none}}
+
+.wh-stage .wh-sea .wh-hook{height:74px;width:74px;padding:0;display:grid;place-content:center;gap:1px;text-align:center;border-radius:50%;background:radial-gradient(circle at 38% 25%,#ba7855ef,#92543fe8);border:1.5px solid #fff2ca}
+.wh-stage .wh-hook small{font:600 11px/1.4 system-ui;white-space:nowrap;color:#fff6d9}
+.wh-stage .wh-hook strong{font:700 24px/1.1 var(--serif);padding-left:.22em}
+
+.wh-tackle-study{display:block;width:100%;max-height:175px;object-fit:contain;background:#faf7ec;border-radius:12px}
+
+.wh-grade-picker{margin:0 0 .8rem}.wh-grade-picker>div{display:flex;gap:.45rem}.wh-grade-picker button{min-height:44px;flex:1;border-radius:1.5rem}.wh-grade-picker button[aria-pressed=true]{background:#315e53;color:#fff9e9}
+
+/* Keep the dismiss control outside the potentially long exhibit/basket scrollport. */
+#overlay[open]{display:flex;flex-direction:column;overflow:hidden;max-height:88vh;max-height:88dvh;padding:0}
+.panel-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:8px 18px;border-bottom:1px solid var(--line);flex:none}
+.panel-bar h2{margin:0;font-size:1.15rem}
+#overlay #closeModal{position:static;min-width:64px;min-height:44px;margin:0;flex:none}
+#overlay #sheet{overflow:auto;overscroll-behavior:contain;min-height:0;padding:12px clamp(12px,3vw,28px) 22px}
+
+@keyframes ice-receipt{0%,72%{visibility:hidden;opacity:0}100%{visibility:visible;opacity:1}}
+.wh-stage[data-method="ice"][data-wordstage="catch"] .wh-paper-card{animation:ice-receipt 1.55s both}
+@media(prefers-reduced-motion:reduce){.wh-stage[data-method="ice"][data-wordstage="catch"] .wh-paper-card{animation:none}}
+
+.wh-stage[data-method="ice"][data-wordstage="wait"] .wh-live{display:grid;grid-template-columns:repeat(2,auto);justify-content:center}
+.wh-stage[data-method="ice"][data-wordstage="wait"] .wh-live h2{grid-column:span 2;text-align:center;margin:0}
+.wh-stage[data-method="ice"][data-wordstage="wait"] .wh-live button{width:auto;height:44px;border-radius:22px;padding:0 16px}

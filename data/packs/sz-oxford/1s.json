@@ -1,0 +1,764 @@
+{
+ "pack": "sz-oxford",
+ "volume": "1s",
+ "edition": "沪教深圳 · 英语口语交际（2024–2025 新版单元）",
+ "lessons": [
+  {
+   "id": "l1",
+   "unit": "Unit 1 · 我的家人",
+   "title": "What is your family like?",
+   "words": [
+    {
+     "word": "grandpa",
+     "ipa": "/ˈɡrænˌpɑː/",
+     "pos": "n.",
+     "meaning": "爷爷；外公",
+     "line": "Grandpa can fold a paper boat.",
+     "scope": "listed",
+     "distractors": [
+      "奶奶；外婆",
+      "爸爸",
+      "妈妈"
+     ]
+    },
+    {
+     "word": "grandma",
+     "ipa": "/ˈɡrænˌmɑː/",
+     "pos": "n.",
+     "meaning": "奶奶；外婆",
+     "line": "Grandma puts a shell in my hand.",
+     "scope": "listed",
+     "distractors": [
+      "爸爸",
+      "妈妈",
+      "哥哥；弟弟"
+     ]
+    },
+    {
+     "word": "dad",
+     "ipa": "/dæd/",
+     "pos": "n.",
+     "meaning": "爸爸",
+     "line": "Dad cuts an apple for us.",
+     "scope": "listed",
+     "distractors": [
+      "妈妈",
+      "哥哥；弟弟",
+      "姐姐；妹妹"
+     ]
+    },
+    {
+     "word": "mum",
+     "ipa": "/mʌm/",
+     "pos": "n.",
+     "meaning": "妈妈",
+     "line": "Mum draws a star on my bag.",
+     "scope": "listed",
+     "distractors": [
+      "哥哥；弟弟",
+      "姐姐；妹妹",
+      "家人；家庭"
+     ]
+    },
+    {
+     "word": "brother",
+     "ipa": "/ˈbrʌðər/",
+     "pos": "n.",
+     "meaning": "哥哥；弟弟",
+     "line": "My brother has a little drum.",
+     "scope": "listed",
+     "distractors": [
+      "姐姐；妹妹",
+      "家人；家庭",
+      "大的"
+     ]
+    },
+    {
+     "word": "sister",
+     "ipa": "/ˈsɪstər/",
+     "pos": "n.",
+     "meaning": "姐姐；妹妹",
+     "line": "My sister and I share a kite.",
+     "scope": "listed",
+     "distractors": [
+      "家人；家庭",
+      "大的",
+      "小的"
+     ]
+    },
+    {
+     "word": "family",
+     "ipa": "/ˈfæməli/",
+     "pos": "n.",
+     "meaning": "家人；家庭",
+     "line": "My family sits under one tree.",
+     "scope": "extension",
+     "distractors": [
+      "大的",
+      "小的",
+      "爱"
+     ]
+    },
+    {
+     "word": "big",
+     "ipa": "/bɪɡ/",
+     "pos": "adj.",
+     "meaning": "大的",
+     "line": "Here is a big box for our hats.",
+     "scope": "extension",
+     "distractors": [
+      "小的",
+      "爱",
+      "爷爷；外公"
+     ]
+    },
+    {
+     "word": "small",
+     "ipa": "/smɔːl/",
+     "pos": "adj.",
+     "meaning": "小的",
+     "line": "A small shell fits in my pocket.",
+     "scope": "extension",
+     "distractors": [
+      "爱",
+      "爷爷；外公",
+      "奶奶；外婆"
+     ]
+    },
+    {
+     "word": "love",
+     "ipa": "/lʌv/",
+     "pos": "v.",
+     "meaning": "爱",
+     "line": "I love our walks together.",
+     "scope": "extension",
+     "distractors": [
+      "爷爷；外公",
+      "奶奶；外婆",
+      "爸爸"
+     ]
+    },
+    {
+     "word": "me",
+     "ipa": "/miː/",
+     "pos": "pron.",
+     "meaning": "我（宾格）",
+     "line": "This photo shows me with Mum.",
+     "scope": "classroom",
+     "distractors": [
+      "爱",
+      "大的",
+      "家人；家庭"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "unit": "Unit 2 · 感受与状态",
+   "title": "How are you today?",
+   "words": [
+    {
+     "word": "cold",
+     "ipa": "/koʊld/",
+     "pos": "adj.",
+     "meaning": "冷的",
+     "line": "My hands feel cold in the wind.",
+     "scope": "listed",
+     "distractors": [
+      "热的",
+      "口渴的",
+      "饥饿的"
+     ]
+    },
+    {
+     "word": "hot",
+     "ipa": "/hɑːt/",
+     "pos": "adj.",
+     "meaning": "热的",
+     "line": "This soup is too hot for me.",
+     "scope": "listed",
+     "distractors": [
+      "口渴的",
+      "饥饿的",
+      "开心的"
+     ]
+    },
+    {
+     "word": "thirsty",
+     "ipa": "/ˈθɝːsti/",
+     "pos": "adj.",
+     "meaning": "口渴的",
+     "line": "I feel thirsty after our walk.",
+     "scope": "listed",
+     "distractors": [
+      "饥饿的",
+      "开心的",
+      "伤心的"
+     ]
+    },
+    {
+     "word": "hungry",
+     "ipa": "/ˈhʌŋɡri/",
+     "pos": "adj.",
+     "meaning": "饥饿的",
+     "line": "Our hungry cat waits by its bowl.",
+     "scope": "listed",
+     "distractors": [
+      "开心的",
+      "伤心的",
+      "累的"
+     ]
+    },
+    {
+     "word": "happy",
+     "ipa": "/ˈhæpi/",
+     "pos": "adj.",
+     "meaning": "开心的",
+     "line": "I feel happy when you visit.",
+     "scope": "extension",
+     "distractors": [
+      "伤心的",
+      "累的",
+      "身体好的"
+     ]
+    },
+    {
+     "word": "sad",
+     "ipa": "/sæd/",
+     "pos": "adj.",
+     "meaning": "伤心的",
+     "line": "The sad boy hugs his bear.",
+     "scope": "extension",
+     "distractors": [
+      "累的",
+      "身体好的",
+      "冷的"
+     ]
+    },
+    {
+     "word": "tired",
+     "ipa": "/taɪrd/",
+     "pos": "adj.",
+     "meaning": "累的",
+     "line": "My tired legs need a rest.",
+     "scope": "extension",
+     "distractors": [
+      "身体好的",
+      "冷的",
+      "热的"
+     ]
+    },
+    {
+     "word": "fine",
+     "ipa": "/faɪn/",
+     "pos": "adj.",
+     "meaning": "身体好的",
+     "line": "I feel fine after a nap.",
+     "scope": "extension",
+     "distractors": [
+      "冷的",
+      "热的",
+      "口渴的"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "unit": "Unit 3 · 书包与数字",
+   "title": "What do you take to school?",
+   "words": [
+    {
+     "word": "one",
+     "ipa": "/wʌn/",
+     "pos": "num.",
+     "meaning": "一",
+     "line": "One duck swims past us.",
+     "scope": "listed",
+     "distractors": [
+      "铅笔盒",
+      "二",
+      "橡皮"
+     ]
+    },
+    {
+     "word": "pencil case",
+     "ipa": "/ˈpensəl keɪs/",
+     "pos": "n.",
+     "meaning": "铅笔盒",
+     "line": "My pencil case has a fish on it.",
+     "scope": "listed",
+     "distractors": [
+      "二",
+      "橡皮",
+      "三"
+     ]
+    },
+    {
+     "word": "two",
+     "ipa": "/tuː/",
+     "pos": "num.",
+     "meaning": "二",
+     "line": "I put two cups on the table.",
+     "scope": "listed",
+     "distractors": [
+      "橡皮",
+      "三",
+      "铅笔"
+     ]
+    },
+    {
+     "word": "eraser",
+     "ipa": "/ɪˈreɪsər/",
+     "pos": "n.",
+     "meaning": "橡皮",
+     "line": "The eraser is next to my pencil.",
+     "scope": "listed",
+     "distractors": [
+      "三",
+      "铅笔",
+      "四"
+     ]
+    },
+    {
+     "word": "three",
+     "ipa": "/θriː/",
+     "pos": "num.",
+     "meaning": "三",
+     "line": "Three birds land on our roof.",
+     "scope": "listed",
+     "distractors": [
+      "铅笔",
+      "四",
+      "直尺"
+     ]
+    },
+    {
+     "word": "pencil",
+     "ipa": "/ˈpensəl/",
+     "pos": "n.",
+     "meaning": "铅笔",
+     "line": "My pencil rolls under the chair.",
+     "scope": "listed",
+     "distractors": [
+      "四",
+      "直尺",
+      "书"
+     ]
+    },
+    {
+     "word": "four",
+     "ipa": "/fɔːr/",
+     "pos": "num.",
+     "meaning": "四",
+     "line": "Our little cart has four wheels.",
+     "scope": "listed",
+     "distractors": [
+      "直尺",
+      "书",
+      "书包"
+     ]
+    },
+    {
+     "word": "ruler",
+     "ipa": "/ˈruːlər/",
+     "pos": "n.",
+     "meaning": "直尺",
+     "line": "I use a ruler to draw a road.",
+     "scope": "listed",
+     "distractors": [
+      "书",
+      "书包",
+      "五"
+     ]
+    },
+    {
+     "word": "book",
+     "ipa": "/bʊk/",
+     "pos": "n.",
+     "meaning": "书",
+     "line": "This book is about little frogs.",
+     "scope": "extension",
+     "distractors": [
+      "书包",
+      "五",
+      "一"
+     ]
+    },
+    {
+     "word": "schoolbag",
+     "ipa": "/ˈskuːlbæɡ/",
+     "pos": "n.",
+     "meaning": "书包",
+     "line": "My schoolbag hangs by the door.",
+     "scope": "extension",
+     "distractors": [
+      "五",
+      "一",
+      "铅笔盒"
+     ]
+    },
+    {
+     "word": "five",
+     "ipa": "/faɪv/",
+     "pos": "num.",
+     "meaning": "五",
+     "line": "I count five spots on the fish.",
+     "scope": "extension",
+     "distractors": [
+      "一",
+      "铅笔盒",
+      "二"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "unit": "Unit 4 · 我会做的事",
+   "title": "What can you do?",
+   "words": [
+    {
+     "word": "draw",
+     "ipa": "/drɔː/",
+     "pos": "v.",
+     "meaning": "画",
+     "line": "I draw a tail on my kite.",
+     "scope": "listed",
+     "distractors": [
+      "写",
+      "读",
+      "唱歌"
+     ]
+    },
+    {
+     "word": "write",
+     "ipa": "/raɪt/",
+     "pos": "v.",
+     "meaning": "写",
+     "line": "I write my name on the card.",
+     "scope": "listed",
+     "distractors": [
+      "读",
+      "唱歌",
+      "跳舞"
+     ]
+    },
+    {
+     "word": "read",
+     "ipa": "/riːd/",
+     "pos": "v.",
+     "meaning": "读",
+     "line": "I can read this little book.",
+     "scope": "listed",
+     "distractors": [
+      "唱歌",
+      "跳舞",
+      "跳起"
+     ]
+    },
+    {
+     "word": "sing",
+     "ipa": "/sɪŋ/",
+     "pos": "v.",
+     "meaning": "唱歌",
+     "line": "I sing softly to the baby.",
+     "scope": "listed",
+     "distractors": [
+      "跳舞",
+      "跳起",
+      "跑"
+     ]
+    },
+    {
+     "word": "dance",
+     "ipa": "/dæns/",
+     "pos": "v.",
+     "meaning": "跳舞",
+     "line": "We dance when the drum starts.",
+     "scope": "listed",
+     "distractors": [
+      "跳起",
+      "跑",
+      "游泳"
+     ]
+    },
+    {
+     "word": "jump",
+     "ipa": "/dʒʌmp/",
+     "pos": "v.",
+     "meaning": "跳起",
+     "line": "I jump over the blue line.",
+     "scope": "extension",
+     "distractors": [
+      "跑",
+      "游泳",
+      "画"
+     ]
+    },
+    {
+     "word": "run",
+     "ipa": "/rʌn/",
+     "pos": "v.",
+     "meaning": "跑",
+     "line": "We run to meet our friends.",
+     "scope": "extension",
+     "distractors": [
+      "游泳",
+      "画",
+      "写"
+     ]
+    },
+    {
+     "word": "swim",
+     "ipa": "/swɪm/",
+     "pos": "v.",
+     "meaning": "游泳",
+     "line": "I swim with Dad in the pool.",
+     "scope": "extension",
+     "distractors": [
+      "画",
+      "写",
+      "读"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l5",
+   "unit": "Unit 5 · 喜欢的动物",
+   "title": "What is your favourite animal?",
+   "words": [
+    {
+     "word": "dog",
+     "ipa": "/dɔːɡ/",
+     "pos": "n.",
+     "meaning": "狗",
+     "line": "Our dog brings me a ball.",
+     "scope": "listed",
+     "distractors": [
+      "猫",
+      "鱼",
+      "鸟"
+     ]
+    },
+    {
+     "word": "cat",
+     "ipa": "/kæt/",
+     "pos": "n.",
+     "meaning": "猫",
+     "line": "The cat sleeps in my basket.",
+     "scope": "listed",
+     "distractors": [
+      "鱼",
+      "鸟",
+      "仓鼠"
+     ]
+    },
+    {
+     "word": "fish",
+     "ipa": "/fɪʃ/",
+     "pos": "n.",
+     "meaning": "鱼",
+     "line": "A little fish hides under a leaf.",
+     "scope": "listed",
+     "distractors": [
+      "鸟",
+      "仓鼠",
+      "陆龟"
+     ]
+    },
+    {
+     "word": "bird",
+     "ipa": "/bɝːd/",
+     "pos": "n.",
+     "meaning": "鸟",
+     "line": "A bird sings outside my window.",
+     "scope": "listed",
+     "distractors": [
+      "仓鼠",
+      "陆龟",
+      "兔子"
+     ]
+    },
+    {
+     "word": "hamster",
+     "ipa": "/ˈhæmstər/",
+     "pos": "n.",
+     "meaning": "仓鼠",
+     "line": "My hamster holds a seed.",
+     "scope": "listed",
+     "distractors": [
+      "陆龟",
+      "兔子",
+      "鸭子"
+     ]
+    },
+    {
+     "word": "tortoise",
+     "ipa": "/ˈtɔːrtəs/",
+     "pos": "n.",
+     "meaning": "陆龟",
+     "line": "The tortoise walks past a flower.",
+     "scope": "listed",
+     "distractors": [
+      "兔子",
+      "鸭子",
+      "狗"
+     ]
+    },
+    {
+     "word": "rabbit",
+     "ipa": "/ˈræbɪt/",
+     "pos": "n.",
+     "meaning": "兔子",
+     "line": "A white rabbit sniffs the grass.",
+     "scope": "extension",
+     "distractors": [
+      "鸭子",
+      "狗",
+      "猫"
+     ]
+    },
+    {
+     "word": "duck",
+     "ipa": "/dʌk/",
+     "pos": "n.",
+     "meaning": "鸭子",
+     "line": "The duck makes ripples in the pond.",
+     "scope": "extension",
+     "distractors": [
+      "狗",
+      "猫",
+      "鱼"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l6",
+   "unit": "Unit 6 · 身边的颜色",
+   "title": "What colours can you see?",
+   "words": [
+    {
+     "word": "red",
+     "ipa": "/red/",
+     "pos": "adj.",
+     "meaning": "红色的",
+     "line": "I tie a red ribbon on my hat.",
+     "scope": "listed",
+     "distractors": [
+      "白色的",
+      "黄色的",
+      "绿色的"
+     ]
+    },
+    {
+     "word": "white",
+     "ipa": "/waɪt/",
+     "pos": "adj.",
+     "meaning": "白色的",
+     "line": "The white sail looks like a wing.",
+     "scope": "listed",
+     "distractors": [
+      "黄色的",
+      "绿色的",
+      "蓝色的"
+     ]
+    },
+    {
+     "word": "yellow",
+     "ipa": "/ˈjeloʊ/",
+     "pos": "adj.",
+     "meaning": "黄色的",
+     "line": "I pick a yellow cup for my milk.",
+     "scope": "listed",
+     "distractors": [
+      "绿色的",
+      "蓝色的",
+      "黑色的"
+     ]
+    },
+    {
+     "word": "green",
+     "ipa": "/ɡriːn/",
+     "pos": "adj.",
+     "meaning": "绿色的",
+     "line": "A green leaf floats past my shoe.",
+     "scope": "listed",
+     "distractors": [
+      "蓝色的",
+      "黑色的",
+      "橙色的"
+     ]
+    },
+    {
+     "word": "blue",
+     "ipa": "/bluː/",
+     "pos": "adj.",
+     "meaning": "蓝色的",
+     "line": "The blue scarf is for Mum.",
+     "scope": "listed",
+     "distractors": [
+      "黑色的",
+      "橙色的",
+      "粉色的"
+     ]
+    },
+    {
+     "word": "black",
+     "ipa": "/blæk/",
+     "pos": "adj.",
+     "meaning": "黑色的",
+     "line": "My rabbit has one black ear.",
+     "scope": "listed",
+     "distractors": [
+      "橙色的",
+      "粉色的",
+      "紫色的"
+     ]
+    },
+    {
+     "word": "orange",
+     "ipa": "/ˈɔːrɪndʒ/",
+     "pos": "adj.",
+     "meaning": "橙色的",
+     "line": "An orange butterfly lands on the gate.",
+     "scope": "extension",
+     "distractors": [
+      "粉色的",
+      "紫色的",
+      "红色的"
+     ]
+    },
+    {
+     "word": "pink",
+     "ipa": "/pɪŋk/",
+     "pos": "adj.",
+     "meaning": "粉色的",
+     "line": "I fold a pink paper flower.",
+     "scope": "extension",
+     "distractors": [
+      "紫色的",
+      "红色的",
+      "白色的"
+     ]
+    },
+    {
+     "word": "purple",
+     "ipa": "/ˈpɝːpəl/",
+     "pos": "adj.",
+     "meaning": "紫色的",
+     "line": "We paint the little boat purple.",
+     "scope": "extension",
+     "distractors": [
+      "红色的",
+      "白色的",
+      "黄色的"
+     ]
+    }
+   ]
+  }
+ ]
+}
